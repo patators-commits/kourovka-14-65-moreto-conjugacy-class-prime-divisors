@@ -1,0 +1,31 @@
+{
+  "title": "Moreto's Conjugacy-Class Prime-Divisors Conjecture (Kourovka Notebook Problem 14.65, 1999): Strong 1*sigma(G) Theorem for All Finite Nilpotent Groups, Unconditional Closure for omega(|G|) <= 3, and Coprime Direct-Product Preservation",
+  "upload_type": "software",
+  "description": "<p>Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide) in the verbatim (ConjClasses.mk y).carrier.ncard and primeFactors.card framework of FormalConjectures/Kourovka/14_65.lean: proves orbit-stabilizer divisibility |cl(y)| | |G|, commutativity iff |rho(G)| = 0, universal order prime-support bound |rho(G)| <= omega(|G|), unconditional resolution of Moreto's (1999) conjecture |rho(G)| <= 3*sigma(G) for all finite groups with at most three prime divisors (omega(|G|) <= 3), a strong character-free 1*sigma(G) theorem realizing every prime in rho(G) inside a single conjugacy class for all finite nilpotent groups, and multiplicative preservation under coprime direct products G x H.</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib4",
+    "formal verification",
+    "math.GR"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601138",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/kourovka-14-65-moreto-conjugacy-class-prime-divisors",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

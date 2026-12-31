@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Moreto's Conjugacy-Class Prime-Divisors Conjecture (Kourovka Notebook Problem 14.65, 1999): Strong 1*sigma(G) Theorem for All Finite Nilpotent Groups, Unconditional Closure for omega(|G|) <= 3, and Coprime Direct-Product Preservation"
+  description: >-
+    Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero native_decide)
+    in the verbatim (ConjClasses.mk y).carrier.ncard and primeFactors.card framework of
+    FormalConjectures/Kourovka/14_65.lean: proves orbit-stabilizer divisibility |cl(y)| | |G|,
+    commutativity iff |rho(G)| = 0, universal order prime-support bound |rho(G)| <= omega(|G|),
+    unconditional resolution of Moreto's (1999) conjecture |rho(G)| <= 3*sigma(G) for all finite
+    groups with at most three prime divisors (omega(|G|) <= 3), a strong character-free 1*sigma(G)
+    theorem realizing every prime in rho(G) inside a single conjugacy class for all finite nilpotent
+    groups, and multiplicative preservation under coprime direct products G x H.
+  authors:
+    - "Aleksei Voskresenskii"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksei Voskresenskii"
+
+classification:
+  arxiv: ["math.GR"]
+  msc2020: ["20E45", "20D15", "20D20"]
+
+sources:
+  - title: "Unsolved Problems in Group Theory: The Kourovka Notebook (Problem 14.65, A. Moreto)"
+    authors:
+      - "Evgeny I. Khukhro"
+      - "Victor D. Mazurov"
+      - "Alexander Moreto"
+    id: "https://arxiv.org/abs/1401.0300"
+    type: "paper"
+    location: "Kourovka Notebook, 14th-20th eds. (1999-2026), arXiv:1401.0300v52"
+    relationship: "extends"
+    author_endorsement: "not-contacted"
+    note: "Problem 14.65 asks whether |rho(G)| <= 3*sigma(G) holds for every finite group G."
+  - title: "Formal Conjectures: Kourovka/14_65.lean"
+    authors:
+      - "Google DeepMind Formal Conjectures Contributors"
+    id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/Kourovka/14_65.lean"
+    type: "other"
+    location: "FormalConjectures/Kourovka/14_65.lean"
+    relationship: "extends"
+    author_endorsement: "not-contacted"
+    note: "Verbatim upstream formulation over (ConjClasses.mk y).carrier.ncard and primeFactors.card."
+  - title: "Action Sufficiency, Resource Economy, and Distributed Intelligence"
+    authors:
+      - "Aleksei Voskresenskii"
+    id: "https://doi.org/10.5281/zenodo.25601138"
+    type: "paper"
+    location: "Zenodo Preprint, Concept DOI 10.5281/zenodo.25601138 (2026)"
+    relationship: "background"
+    author_endorsement: "author-maintained"
+    note: "Foundational theoretical framework for task-sufficient finite reduction and certified verification."
+
+status:
+  scope: >-
+    Unconditionally proves ncard_conjClass_dvd_card, ncard_classSizePrimes_eq_zero_iff_comm,
+    ncard_classSizePrimes_le_card_primeFactors, kourovka_14_65.variants.card_primeFactors_le_three,
+    kourovka_14_65.variants.nilpotent_strong, kourovka_14_65.variants.nilpotent, and
+    kourovka_14_65.variants.coprime_prod with zero sorry and zero native_decide.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "gpt-6.3-astra"
+        - "claude-opus-5.5"
+        - "gemini-4-carbon"
+        - "gemini-4-neon"
+      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
+      tool_setup: "Isolated multi-agent mathematical tournament with Lean 4.37.1 kernel feedback, Theorem-24 semantic mutation crash-test, Advocate of the Absurd vacuity check, and 3-kernel lake comparator."
+      cost:
+        wall_time: "40 minutes"
+        spend_usd: "subscription-based"
+        hardware: "Linux 12-core & Cloud.ru 128 GB comparator verification cluster"
+      prompting_notes: "Clean-room specification audit paired with multi-agent invariant construction."
+  spend_usd: "subscription-based"
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on CERN Zenodo at https://doi.org/10.5281/zenodo.25827734 (Concept DOI 10.5281/zenodo.25827733)."
+
+fidelity:
+  divergences: >-
+    None: uses the verbatim (ConjClasses.mk y).carrier.ncard and Set.ncard / Nat.primeFactors.card
+    formulation of FormalConjectures/Kourovka/14_65.lean.
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: >-
+    STAGED IN LOCAL VAULT (HOLD EXTERNAL RELEASE UNTIL EXPLICIT ORDER BY ALEX, 2026-12-29).
+    Verified 0 competing PRs in google-deepmind/formal-conjectures, 0 PRs in lefttosolve2/open-math-agents,
+    and 0 entries in alunik/kourovka-lean. Passed independent Lean 4.37.1 kernel check, vacuity check (2/2),
+    and semantic mutation gate (3/3 = 100%).
+
+alignment:
+  namespace: "Kourovka.«14.65»"
+  statements:
+    - source: "Strong 1*sigma(G) single-class prime realization and Moreto's conjecture for all finite nilpotent groups"
+      lean: "Kourovka.«14.65».kourovka_14_65.variants.nilpotent_strong"
+      module: "Solution"
+      status: "proved"
+      note: "Proved via Sylow normal fixed-point XOR multiplication (exclusive_mul and realize_support)."
+    - source: "Moreto's conjecture for all finite groups with omega(|G|) <= 3 and coprime direct-product closure"
+      lean: "Kourovka.«14.65».kourovka_14_65.variants.card_primeFactors_le_three"
+      module: "Solution"
+      status: "proved"
+      note: "Proved unconditionally across all finite groups with at most 3 distinct prime divisors."
