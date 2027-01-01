@@ -2,13 +2,13 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "Kourovka.«14.65».ncard_conjClass_dvd_card",
-    "Kourovka.«14.65».ncard_classSizePrimes_eq_zero_iff_comm",
-    "Kourovka.«14.65».ncard_classSizePrimes_le_card_primeFactors",
-    "Kourovka.«14.65».kourovka_14_65.variants.card_primeFactors_le_three",
-    "Kourovka.«14.65».kourovka_14_65.variants.nilpotent_strong",
-    "Kourovka.«14.65».kourovka_14_65.variants.nilpotent",
-    "Kourovka.«14.65».kourovka_14_65.variants.coprime_prod"
+    "Kourovka.P14_65.ncard_conjClass_dvd_card",
+    "Kourovka.P14_65.ncard_classSizePrimes_eq_zero_iff_comm",
+    "Kourovka.P14_65.ncard_classSizePrimes_le_card_primeFactors",
+    "Kourovka.P14_65.kourovka_14_65.variants.card_primeFactors_le_three",
+    "Kourovka.P14_65.kourovka_14_65.variants.nilpotent_strong",
+    "Kourovka.P14_65.kourovka_14_65.variants.nilpotent",
+    "Kourovka.P14_65.kourovka_14_65.variants.coprime_prod"
   ],
   "definition_names": [],
   "permitted_axioms": [

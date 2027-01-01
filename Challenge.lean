@@ -12,7 +12,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«14.65»
+namespace Kourovka.P14_65
 
 /-- The set `ρ(G)` of prime numbers dividing the size of at least one conjugacy class of `G`
 (matching verbatim the set inside `FormalConjectures/Kourovka/14_65.lean`). -/
@@ -90,4 +90,4 @@ theorem kourovka_14_65.variants.coprime_prod
         3 * (ConjClasses.mk z).carrier.ncard.primeFactors.card := by
   sorry
 
-end Kourovka.«14.65»
+end Kourovka.P14_65

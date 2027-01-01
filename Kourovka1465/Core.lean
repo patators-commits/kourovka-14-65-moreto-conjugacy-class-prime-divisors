@@ -12,7 +12,7 @@ public import Mathlib.Tactic.Ring
 
 @[expose] public section
 
-namespace Kourovka.«14.65»
+namespace Kourovka.P14_65
 
 /-- Prime divisors of conjugacy-class sizes. -/
 def classSizePrimes (G : Type*) [Group G] : Set ℕ :=
@@ -490,4 +490,4 @@ theorem kourovka_14_65.variants.coprime_prod
   exact hu.trans ((Nat.add_le_add hx hy).trans
     (by rw [← Nat.mul_add]; exact Nat.mul_le_mul_left 3 hc))
 
-end Kourovka.«14.65»
+end Kourovka.P14_65
